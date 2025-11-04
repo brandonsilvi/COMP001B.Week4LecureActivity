@@ -8,3 +8,13 @@ body {
     padding: 0 3px;
 
 }
+h1, h2 {
+    font-family: 'Merriweather', serif;
+    line-height: 5px;
+    margin-top: 1%;
+    margin-bottom: 1%;
+    color: rgb(20, 240, 20);
+}
+main, aside, article {
+    
+}
